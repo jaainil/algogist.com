@@ -2,31 +2,30 @@
 
 <div align="center">
 
-## astro-erudite
+## Algogist
 
 ![Stargazers]
 [![License]](LICENSE)
 
 </div>
 
-astro-erudite is an opinionated, unstyled static blogging template built with [Astro](https://astro.build/), [Tailwind](https://tailwindcss.com/), and [shadcn/ui](https://ui.shadcn.com/). Extraordinarily loosely based off the [Astro Micro](https://astro-micro.vercel.app/) theme by [trevortylerlee](https://github.com/trevortylerlee).
+Algogist delivers sharp AI news, algorithm deep dives, and no-BS tech insights. Built with [Astro](https://astro.build/), [Tailwind](https://tailwindcss.com/), and [shadcn/ui](https://ui.shadcn.com/). Cut through the noise and get the real AI story.
 
 | ![Preview 1](/public/static/preview-1.png) | ![Preview 2](/public/static/preview-2.png) |
 | ------------------------------------------ | ------------------------------------------ |
 | ![Preview 3](/public/static/preview-3.png) | ![Preview 4](/public/static/preview-4.png) |
 
 > [!NOTE]
-> To learn more about why this template exists, read [The State of Static Blogs in 2024](https://astro-erudite.vercel.app/blog/the-state-of-static-blogs), where I share my take on what constitutes a great blogging template and my goals while developing this one.
+> Stay ahead with fresh updates on AI, coding, and emerging technologies.
 
 ---
 
 ## Community Examples
 
-Below are some fantastic examples of websites based on this template. If you wish to add your site to this list, open a pull request!
+Below are some fantastic examples of websites. If you wish to add your site to this list, open a pull request!
 
 | Site                                                 | Author                                                 | Description/Features                                                                                                                                      | Source                                                  |
 | ---------------------------------------------------- | ------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-| [enscribe.dev](https://enscribe.dev)                 | [@jktrn](https://github.com/jktrn)                     | Heavily modified bento-style homepage with client interactivity, with custom MDX components!                                                              | [→](https://github.com/jktrn/enscribe.dev)              |
 | [emile.sh](https://emile.sh)                         | [@echoghi](https://github.com/echoghi)                 | A minimalist personal blog using the [flexoki](https://stephango.com/flexoki) theme                                                                       | [→](https://github.com/echoghi/v5)                      |
 | [decentparadox.me](https://decentparadox.me)         | [@decentparadox](https://github.com/decentparadox)     | A heavily customized personal portfolio with a sci-fi theme!                                                                                              | [→](https://github.com/decentparadox/decentparadox.me)  |
 | [flocto.github.io](https://flocto.github.io/)        | [@flocto](https://github.com/flocto)                   | A slightly modified personal blog                                                                                                                         | [→](https://github.com/flocto/flocto.github.io)         |
@@ -112,9 +111,9 @@ Edit the `src/consts.ts` file to update your site's metadata, navigation links, 
 
 ```ts
 export const SITE: Site = {
-  title: 'astro-erudite',
+  title: 'Algogist',
   description: // ...
-  href: 'https://astro-erudite.vercel.app',
+  href: 'https://algogist.com',
   featuredPostCount: 2,
   postsPerPage: 3,
 }
@@ -129,7 +128,7 @@ export const NAV_LINKS: SocialLink[] = [
 
 export const SOCIAL_LINKS: SocialLink[] = [
   {
-    href: 'https://github.com/jktrn',
+    href: 'https://github.com/jaainil',
     label: 'GitHub',
   },
   // ...
@@ -172,7 +171,7 @@ Favicons are generated using [RealFaviconGenerator](https://realfavicongenerator
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="shortcut icon" href="/favicon.ico" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-<meta name="apple-mobile-web-app-title" content="astro-erudite" />
+<meta name="apple-mobile-web-app-title" content="Algogist" />
 <link rel="manifest" href="/site.webmanifest" />
 ```
 
@@ -219,7 +218,7 @@ avatar: 'https://gravatar.com/avatar/9bfdc4ec972793cf05cb91efce5f4aaaec2a0da1bf4
 bio: 'd(-_-)b'
 website: 'https://enscribe.dev'
 twitter: 'https://twitter.com/enscry'
-github: 'https://github.com/jktrn'
+github: 'https://github.com/jaainil'
 mail: 'jason@enscribe.dev'
 ---
 ```
@@ -278,17 +277,17 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ### Star History
 
-<a href="https://star-history.com/#jktrn/astro-erudite&Date">
+<a href="https://star-history.com/#jaainil/algogist.com&Date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=jktrn/astro-erudite&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=jktrn/astro-erudite&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=jktrn/astro-erudite&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=jaainil/algogist.com&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=jaainil/algogist.com&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=jaainil/algogist.com&type=Date" />
  </picture>
 </a>
 
 ---
 
-Built with &hearts; by [enscribe](https://enscribe.dev)!
+Built with &hearts; by [jainil](https://algogist.com)!
 
-[Stargazers]: https://img.shields.io/github/stars/jktrn/astro-erudite?color=fafafa&logo=github&logoColor=fff&style=for-the-badge
-[License]: https://img.shields.io/github/license/jktrn/astro-erudite?color=0a0a0a&logo=github&logoColor=fff&style=for-the-badge
+[Stargazers]: https://img.shields.io/github/stars/jaainil/algogist.com?color=fafafa&logo=github&logoColor=fff&style=for-the-badge
+[License]: https://img.shields.io/github/license/jaainil/algogist.com?color=0a0a0a&logo=github&logoColor=fff&style=for-the-badge
